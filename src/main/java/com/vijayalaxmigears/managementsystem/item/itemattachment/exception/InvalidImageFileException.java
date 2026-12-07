@@ -1,0 +1,8 @@
+package com.vijayalaxmigears.managementsystem.item.itemattachment.exception;
+
+public class InvalidImageFileException extends RuntimeException {
+
+    public InvalidImageFileException(String message) {
+        super(message);
+    }
+}
