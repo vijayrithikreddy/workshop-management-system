@@ -1,0 +1,214 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24792 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ---------------< com.vijayalaxmigears:managementsystem >----------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24792 auto-discovered prefixes for remote repository maven-central (prefixes-maven-central.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to flyway-community-db-support (https://maven.pkg.github.com/flyway/flyway-community-db-support): HTTP Status: 401
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ managementsystem ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ managementsystem ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ managementsystem ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ managementsystem ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ managementsystem ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.vijayalaxmigears.managementsystem.integration.AttachmentIntegrationTests
+00:15:59.150 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.vijayalaxmigears.managementsystem.integration.AttachmentIntegrationTests]: AttachmentIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:15:59.470 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.vijayalaxmigears.managementsystem.ManagementsystemApplication for test class com.vijayalaxmigears.managementsystem.integration.AttachmentIntegrationTests
+00:15:59.723 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.5)
+
+2026-12-08T00:16:00.334+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.AttachmentIntegrationTests       : Starting AttachmentIntegrationTests using Java 25 with PID 29712 (started by Rithik Reddy in D:\managementsystem)
+2026-12-08T00:16:00.335+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.AttachmentIntegrationTests       : The following 1 profile is active: "test"
+2026-12-08T00:16:02.262+05:30  INFO 29712 --- [workshop-management-test] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-08T00:16:02.562+05:30  INFO 29712 --- [workshop-management-test] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 278 ms. Found 14 JPA repository interfaces.
+2026-12-08T00:16:04.056+05:30  INFO 29712 --- [workshop-management-test] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-08T00:16:04.560+05:30  INFO 29712 --- [workshop-management-test] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3b218c74
+2026-12-08T00:16:04.563+05:30  INFO 29712 --- [workshop-management-test] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-08T00:16:04.670+05:30  INFO 29712 --- [workshop-management-test] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/workshop_management_test?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC (MySQL 8.0)
+2026-12-08T00:16:04.788+05:30  INFO 29712 --- [workshop-management-test] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.069s)
+2026-12-08T00:16:04.822+05:30  INFO 29712 --- [workshop-management-test] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema `workshop_management_test`: 2
+2026-12-08T00:16:04.835+05:30  INFO 29712 --- [workshop-management-test] [           main] o.f.core.internal.command.DbMigrate      : Schema `workshop_management_test` is up to date. No migration necessary.
+2026-12-08T00:16:05.102+05:30  INFO 29712 --- [workshop-management-test] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-08T00:16:05.285+05:30  INFO 29712 --- [workshop-management-test] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.26.Final
+2026-12-08T00:16:05.390+05:30  INFO 29712 --- [workshop-management-test] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-08T00:16:06.242+05:30  INFO 29712 --- [workshop-management-test] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-08T00:16:06.539+05:30  INFO 29712 --- [workshop-management-test] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-08T00:16:10.245+05:30  INFO 29712 --- [workshop-management-test] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-08T00:16:10.253+05:30  INFO 29712 --- [workshop-management-test] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-08T00:16:11.010+05:30  INFO 29712 --- [workshop-management-test] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.modelmapper.internal.typetools.TypeResolver (file:/C:/Users/Rithik%20Reddy/.m2/repository/org/modelmapper/modelmapper/3.2.2/modelmapper-3.2.2.jar)
+WARNING: Please consider reporting this to the maintainers of class org.modelmapper.internal.typetools.TypeResolver
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+2026-12-08T00:16:15.164+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.AttachmentIntegrationTests       : Started AttachmentIntegrationTests in 15.457 seconds (process running for 17.366)
+2026-12-08T00:16:15.527+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.b.ReferenceDataInitializer         : Reference data ready (created 0 process masters, 0 candidate templates)
+2026-12-08T00:16:15.538+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.v.c.CapabilityServiceImpl          : Checking initial capability data
+2026-12-08T00:16:15.568+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.v.c.CapabilityServiceImpl          : Initial capability data check completed. Inserted: 0
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (C:\Users\Rithik Reddy\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.7\byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-08T00:16:16.538+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:16.634+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 55
+2026-12-08T00:16:16.836+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Saved 1 planned processes for Item 52
+2026-12-08T00:16:16.967+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Generated Job number JOB-2026-0001
+2026-12-08T00:16:16.973+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Job JOB-2026-0001 registered successfully
+2026-12-08T00:16:17.035+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Job 55 cancelled
+2026-12-08T00:16:17.394+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:17.402+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 56
+2026-12-08T00:16:17.455+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemAttachmentServiceImpl      : Image uploaded for itemId=53, attachmentId=4
+2026-12-08T00:16:17.572+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:17.581+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 57
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.74 s -- in com.vijayalaxmigears.managementsystem.integration.AttachmentIntegrationTests
+[INFO] Running com.vijayalaxmigears.managementsystem.integration.DashboardIntegrationTests
+2026-12-08T00:16:17.630+05:30  INFO 29712 --- [workshop-management-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.vijayalaxmigears.managementsystem.integration.DashboardIntegrationTests]: DashboardIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-08T00:16:17.632+05:30  INFO 29712 --- [workshop-management-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.vijayalaxmigears.managementsystem.ManagementsystemApplication for test class com.vijayalaxmigears.managementsystem.integration.DashboardIntegrationTests
+2026-12-08T00:16:17.660+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:17.673+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 58
+2026-12-08T00:16:17.690+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:17.700+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 59
+2026-12-08T00:16:17.735+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Saved 1 planned processes for Item 55
+2026-12-08T00:16:17.758+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Generated Job number JOB-2026-0001
+2026-12-08T00:16:17.758+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Job JOB-2026-0001 registered successfully
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.452 s -- in com.vijayalaxmigears.managementsystem.integration.DashboardIntegrationTests
+[INFO] Running com.vijayalaxmigears.managementsystem.integration.JobRegistrationIntegrationTests
+2026-12-08T00:16:18.088+05:30  INFO 29712 --- [workshop-management-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.vijayalaxmigears.managementsystem.integration.JobRegistrationIntegrationTests]: JobRegistrationIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-08T00:16:18.094+05:30  INFO 29712 --- [workshop-management-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.vijayalaxmigears.managementsystem.ManagementsystemApplication for test class com.vijayalaxmigears.managementsystem.integration.JobRegistrationIntegrationTests
+2026-12-08T00:16:18.116+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:18.123+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 60
+2026-12-08T00:16:18.155+05:30  WARN 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Invalid Job operation: Item 'Unplanned Gear' must have at least one planned process before registration
+2026-12-08T00:16:18.186+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:18.195+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 61
+2026-12-08T00:16:18.237+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Saved 1 planned processes for Item 57
+2026-12-08T00:16:18.266+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Generated Job number JOB-2026-0001
+2026-12-08T00:16:18.267+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Job JOB-2026-0001 registered successfully
+2026-12-08T00:16:18.288+05:30  WARN 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Invalid Job operation: Only draft Jobs can be registered
+2026-12-08T00:16:18.306+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:18.311+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 62
+2026-12-08T00:16:18.321+05:30  WARN 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Invalid Job operation: At least one Item is required before registration
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.248 s -- in com.vijayalaxmigears.managementsystem.integration.JobRegistrationIntegrationTests
+[INFO] Running com.vijayalaxmigears.managementsystem.integration.PricingPaymentIntegrationTests
+2026-12-08T00:16:18.345+05:30  INFO 29712 --- [workshop-management-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.vijayalaxmigears.managementsystem.integration.PricingPaymentIntegrationTests]: PricingPaymentIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-08T00:16:18.349+05:30  INFO 29712 --- [workshop-management-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.vijayalaxmigears.managementsystem.ManagementsystemApplication for test class com.vijayalaxmigears.managementsystem.integration.PricingPaymentIntegrationTests
+2026-12-08T00:16:18.370+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:18.374+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 63
+2026-12-08T00:16:18.400+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Saved 1 planned processes for Item 58
+2026-12-08T00:16:18.420+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Generated Job number JOB-2026-0001
+2026-12-08T00:16:18.421+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Job JOB-2026-0001 registered successfully
+2026-12-08T00:16:18.481+05:30  WARN 29712 --- [workshop-management-test] [           main] c.v.m.pricing.JobPricingServiceImpl      : Rejected unauthorised discount change for Job 63
+2026-12-08T00:16:18.483+05:30  WARN 29712 --- [workshop-management-test] [           main] c.v.m.pricing.JobPricingServiceImpl      : Rejected unauthorised discount change for Job 63
+2026-12-08T00:16:18.502+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.pricing.JobPricingServiceImpl      : Discount for Job 63 changed from 0.00 to 250.50 by Cashier
+2026-12-08T00:16:18.526+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.pricing.JobPricingServiceImpl      : Discount for Job 63 changed from 250.50 to 300.00 by Owner
+2026-12-08T00:16:18.578+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:18.583+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 64
+2026-12-08T00:16:18.614+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Saved 1 planned processes for Item 59
+2026-12-08T00:16:18.633+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Generated Job number JOB-2026-0001
+2026-12-08T00:16:18.633+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Job JOB-2026-0001 registered successfully
+2026-12-08T00:16:18.650+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.pricing.JobPricingServiceImpl      : Discount for Job 64 changed from 0.00 to 300.00 by Owner
+2026-12-08T00:16:18.678+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.p.CustomerPaymentServiceImpl       : Payment 7 of 500.00 recorded for Job 64
+2026-12-08T00:16:18.684+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.p.CustomerPaymentServiceImpl       : Payment 8 of 250.50 recorded for Job 64
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.393 s -- in com.vijayalaxmigears.managementsystem.integration.PricingPaymentIntegrationTests
+[INFO] Running com.vijayalaxmigears.managementsystem.integration.ProductionFlowIntegrationTests
+2026-12-08T00:16:18.739+05:30  INFO 29712 --- [workshop-management-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.vijayalaxmigears.managementsystem.integration.ProductionFlowIntegrationTests]: ProductionFlowIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-08T00:16:18.742+05:30  INFO 29712 --- [workshop-management-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.vijayalaxmigears.managementsystem.ManagementsystemApplication for test class com.vijayalaxmigears.managementsystem.integration.ProductionFlowIntegrationTests
+2026-12-08T00:16:18.761+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:18.767+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 65
+2026-12-08T00:16:18.825+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Saved 3 planned processes for Item 60
+2026-12-08T00:16:18.862+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Generated Job number JOB-2026-0001
+2026-12-08T00:16:18.863+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Job JOB-2026-0001 registered successfully
+2026-12-08T00:16:18.966+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Process 46 added to Production Flow for Item 60 at sequence 1
+2026-12-08T00:16:18.987+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Process 46 automatically completed before starting process 47 for Item 60
+2026-12-08T00:16:19.002+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Process 47 added to Production Flow for Item 60 at sequence 2
+2026-12-08T00:16:19.033+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Process 47 marked COMPLETED for Item 60
+2026-12-08T00:16:19.066+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Process 48 added to Production Flow for Item 60 at sequence 3
+2026-12-08T00:16:19.106+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:19.113+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 66
+2026-12-08T00:16:19.158+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Saved 1 planned processes for Item 61
+2026-12-08T00:16:19.174+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Saved 1 planned processes for Item 62
+2026-12-08T00:16:19.200+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Generated Job number JOB-2026-0001
+2026-12-08T00:16:19.201+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Job JOB-2026-0001 registered successfully
+2026-12-08T00:16:19.252+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Process 49 added to Production Flow for Item 61 at sequence 1
+2026-12-08T00:16:19.262+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Process 49 marked COMPLETED for Item 61
+2026-12-08T00:16:19.295+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.item.ItemServiceImpl               : Updating inspection for Item ID: 61
+2026-12-08T00:16:19.297+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.item.ItemServiceImpl               : Inspection updated successfully for Item ID: 61
+2026-12-08T00:16:19.338+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Process 50 added to Production Flow for Item 62 at sequence 1
+2026-12-08T00:16:19.347+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Process 50 marked COMPLETED for Item 62
+2026-12-08T00:16:19.348+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.item.ItemServiceImpl               : Updating inspection for Item ID: 62
+2026-12-08T00:16:19.348+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.item.ItemServiceImpl               : Inspection updated successfully for Item ID: 62
+2026-12-08T00:16:19.408+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:19.415+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 67
+2026-12-08T00:16:19.462+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Saved 1 planned processes for Item 63
+2026-12-08T00:16:19.495+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Generated Job number JOB-2026-0001
+2026-12-08T00:16:19.496+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Job JOB-2026-0001 registered successfully
+2026-12-08T00:16:19.542+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:19.546+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 68
+2026-12-08T00:16:19.584+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Saved 2 planned processes for Item 64
+2026-12-08T00:16:19.612+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Generated Job number JOB-2026-0001
+2026-12-08T00:16:19.613+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Job JOB-2026-0001 registered successfully
+2026-12-08T00:16:19.696+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemProcessServiceImpl         : Process 52 added to Production Flow for Item 64 at sequence 1
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.971 s -- in com.vijayalaxmigears.managementsystem.integration.ProductionFlowIntegrationTests
+[INFO] Running com.vijayalaxmigears.managementsystem.integration.SpecificationTemplateIntegrationTests
+2026-12-08T00:16:19.712+05:30  INFO 29712 --- [workshop-management-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.vijayalaxmigears.managementsystem.integration.SpecificationTemplateIntegrationTests]: SpecificationTemplateIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-08T00:16:19.713+05:30  INFO 29712 --- [workshop-management-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.vijayalaxmigears.managementsystem.ManagementsystemApplication for test class com.vijayalaxmigears.managementsystem.integration.SpecificationTemplateIntegrationTests
+2026-12-08T00:16:19.725+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:19.729+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 69
+2026-12-08T00:16:19.771+05:30  INFO 29712 --- [workshop-management-test] [           main] v.m.i.s.SpecificationTemplateServiceImpl : Specification template created: id=16, gearType=SPUR, name=Integration Spur Template 3e9c2554-d164-4462-be1b-719c1bd44800
+2026-12-08T00:16:19.859+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemSpecificationServiceImpl   : Applied template 16 to Item 65 (1 fields written)
+2026-12-08T00:16:19.928+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemSpecificationServiceImpl   : Applied template 16 to Item 65 (0 fields written)
+2026-12-08T00:16:19.953+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemSpecificationServiceImpl   : Applied template 16 to Item 65 (2 fields written)
+2026-12-08T00:16:19.979+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:19.982+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 70
+2026-12-08T00:16:19.999+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemSpecificationServiceImpl   : Bulk-upserted 2 specifications for Item 66
+2026-12-08T00:16:20.009+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.m.i.i.ItemSpecificationServiceImpl   : Bulk-upserted 2 specifications for Item 66
+2026-12-08T00:16:20.048+05:30  INFO 29712 --- [workshop-management-test] [           main] v.m.i.s.SpecificationTemplateServiceImpl : Specification template created: id=17, gearType=SPUR, name=Integration Spur Template 1e7e2242-3cbf-499f-b9bc-155c6a69bcec
+2026-12-08T00:16:20.062+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Creating draft Job
+2026-12-08T00:16:20.067+05:30  INFO 29712 --- [workshop-management-test] [           main] c.v.managementsystem.job.JobServiceImpl  : Draft Job created with ID 71
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.389 s -- in com.vijayalaxmigears.managementsystem.integration.SpecificationTemplateIntegrationTests
+[INFO] Running com.vijayalaxmigears.managementsystem.ManagementsystemApplicationTests
+2026-12-08T00:16:20.103+05:30  INFO 29712 --- [workshop-management-test] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.vijayalaxmigears.managementsystem.ManagementsystemApplicationTests]: ManagementsystemApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-08T00:16:20.135+05:30  INFO 29712 --- [workshop-management-test] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.vijayalaxmigears.managementsystem.ManagementsystemApplication for test class com.vijayalaxmigears.managementsystem.ManagementsystemApplicationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.046 s -- in com.vijayalaxmigears.managementsystem.ManagementsystemApplicationTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  28.993 s
+[INFO] Finished at: 2026-12-08T00:16:20+05:30
+[INFO] ------------------------------------------------------------------------
